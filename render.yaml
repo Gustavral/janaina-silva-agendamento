@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: janaina-silva-agendamento
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
